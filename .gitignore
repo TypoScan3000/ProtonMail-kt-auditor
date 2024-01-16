@@ -1,0 +1,5 @@
+.DS_Store
+monitor/teststate/state_epoch_*.json
+state/*
+scripts/email-config.json
+scripts/logs.json

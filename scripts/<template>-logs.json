@@ -1,0 +1,163 @@
+{
+  "operators": [
+    {
+      "logs": [
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEtXYwB63GyNLkS9L1vqKNnP10+jrW+lldthxg090fY4eG40Xg1RvANWqrJ5GVydc9u8H3cYZp9LNfkAmqrr2NqQ==",
+          "mmd": 86400,
+          "url": "https://oak.ct.letsencrypt.org/2025h2/",
+          "log_id": "DeHyMCvTDcFAYhIJ6lUu/Ed0fLHX6TDvDkIetH5OqjQ=",
+          "description": "Let's Encrypt Oak 2025h2",
+          "temporal_interval": {
+            "end_exclusive": "2026-01-20T00:00:00+00:00",
+            "start_inclusive": "2025-06-20T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEr+TzlCzfpie1/rJhgxnIITojqKk9VK+8MZoc08HjtsLzD8e5yjsdeWVhIiWCVk6Y6KomKTYeKGBv6xVu93zQug==",
+          "mmd": 86400,
+          "url": "https://ct.googleapis.com/logs/us1/argon2025h2/",
+          "log_id": "EvFONL1TckyEBhnDjz96E/jntWKHiJxtMAWE6+WGJjo=",
+          "description": "Google Argon 2025h2",
+          "temporal_interval": {
+            "end_exclusive": "2026-01-01T00:00:00+00:00",
+            "start_inclusive": "2025-07-01T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEVkPXfnvUcre6qVG9NpO36bWSD+pet0Wjkv3JpTyArBog7yUvuOEg96g6LgeN5uuk4n0kY59Gv5RzUo2Wrqkm/Q==",
+          "mmd": 86400,
+          "url": "https://oak.ct.letsencrypt.org/2024h1/",
+          "log_id": "O1N3dT4tuYBOizBbBv5AO2fYT8P0x70ADS1yb+H61Bc=",
+          "description": "Let's Encrypt Oak 2024h1",
+          "temporal_interval": {
+            "end_exclusive": "2024-07-20T00:00:00+00:00",
+            "start_inclusive": "2023-12-20T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE13PWU0fp88nVfBbC1o9wZfryUTapE4Av7fmU01qL6E8zz8PTidRfWmaJuiAfccvKu5+f81wtHqOBWa+Ss20waA==",
+          "mmd": 86400,
+          "url": "https://oak.ct.letsencrypt.org/2024h2/",
+          "log_id": "PxdLT9ciR1iUHWUchL4NEu2QN38fhWrrwb8ohez4ZG4=",
+          "description": "Let's Encrypt Oak 2024h2",
+          "temporal_interval": {
+            "end_exclusive": "2025-01-20T00:00:00+00:00",
+            "start_inclusive": "2024-06-20T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIIKh+WdoqOTblJji4WiH5AltIDUzODyvFKrXCBjw/Rab0/98J4LUh7dOJEY7+66+yCNSICuqRAX+VPnV8R1Fmg==",
+          "mmd": 86400,
+          "url": "https://ct.googleapis.com/logs/us1/argon2025h1/",
+          "log_id": "TnWjJ1yaEMM4W2zU3z9S6x3w4I4bjWnAsfpksWKaOd8=",
+          "description": "Google Argon 2025h1",
+          "temporal_interval": {
+            "end_exclusive": "2025-07-01T00:00:00+00:00",
+            "start_inclusive": "2025-01-01T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEuWDgNB415GUAk0+QCb1a7ETdjA/O7RE+KllGmjG2x5n33O89zY+GwjWlPtwpurvyVOKoDIMIUQbeIW02UI44TQ==",
+          "mmd": 86400,
+          "url": "https://ct.googleapis.com/logs/eu1/xenon2024/",
+          "log_id": "dv+IPwq2+5VRwmHM9Ye6NLSkzbsp3GhCCp/mZ0xaOnQ=",
+          "description": "Google Xenon 2024",
+          "temporal_interval": {
+            "end_exclusive": "2025-01-01T00:00:00+00:00",
+            "start_inclusive": "2024-01-01T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEKeBpU9ejnCaIZeX39EsdF5vDvf8ELTHdLPxikl4y4EiROIQfS4ercpnMHfh8+TxYVFs3ELGr2IP7hPGVPy4vHA==",
+          "mmd": 86400,
+          "url": "https://oak.ct.letsencrypt.org/2025h1/",
+          "log_id": "ouMK5EXvva2bfjjtR2d3U9eCW4SU1yteGyzEuVCkR+c=",
+          "description": "Let's Encrypt Oak 2025h1",
+          "temporal_interval": {
+            "end_exclusive": "2025-07-20T00:00:00+00:00",
+            "start_inclusive": "2024-12-20T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEchY+C+/vzj5g3ZXLY3q5qY1Kb2zcYYCmRV4vg6yU84WI0KV00HuO/8XuQqLwLZPjwtCymeLhQunSxgAnaXSuzg==",
+          "mmd": 86400,
+          "url": "https://ct.googleapis.com/logs/xenon2023/",
+          "log_id": "rfe++nz/EMiLnT2cHj4YarRnKV3PsQwkyoWGNOvcgoo=",
+          "description": "Google Xenon 2023",
+          "temporal_interval": {
+            "end_exclusive": "2024-01-01T00:00:00+00:00",
+            "start_inclusive": "2023-01-01T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEsz0OeL7jrVxEXJu+o4QWQYLKyokXHiPOOKVUL3/TNFFquVzDSer7kZ3gijxzBp98ZTgRgMSaWgCmZ8OD74mFUQ==",
+          "mmd": 86400,
+          "url": "https://oak.ct.letsencrypt.org/2023/",
+          "log_id": "tz77JN+cTbp18jnFulj0bF38Qs96nzXEnh0JgSXttJk=",
+          "description": "Let's Encrypt Oak 2023",
+          "temporal_interval": {
+            "end_exclusive": "2024-01-07T00:00:00+00:00",
+            "start_inclusive": "2023-01-01T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEguLOkEA/gQ7f6uEgK14uMFRGgblY7a+9/zanngtfamuRpcGY4fLN6xcgcMoqEuZUeFDc/239HKe2Oh/5JqkbvQ==",
+          "mmd": 86400,
+          "url": "https://ct.googleapis.com/logs/eu1/xenon2025h1/",
+          "log_id": "zxFW7tUufK/zh1vZaS6b6RpxZ0qwF+ysAdJbd87MOwg=",
+          "description": "Google Xenon 2025h1",
+          "temporal_interval": {
+            "end_exclusive": "2025-07-01T00:00:00+00:00",
+            "start_inclusive": "2025-01-01T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEa+Cv7QZ8Pe/ZDuRYSwTYKkeZkIl6uTaldcgEuMviqiu1aJ2IKaKlz84rmhWboD6dlByyt0ryUexA7WJHpANJhg==",
+          "mmd": 86400,
+          "url": "https://ct.googleapis.com/logs/eu1/xenon2025h2/",
+          "log_id": "3dzKNJXX4RYF55Uy+sef+D0cUN/bADoUEnYKLKy7yCo=",
+          "description": "Google Xenon 2025h2",
+          "temporal_interval": {
+            "end_exclusive": "2026-01-01T00:00:00+00:00",
+            "start_inclusive": "2025-07-01T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE0JCPZFJOQqyEti5M8j13ALN3CAVHqkVM4yyOcKWCu2yye5yYeqDpEXYoALIgtM3TmHtNlifmt+4iatGwLpF3eA==",
+          "mmd": 86400,
+          "url": "https://ct.googleapis.com/logs/argon2023/",
+          "log_id": "6D7Q2j71BjUy51covIlryQPTy9ERa+zraeF3fW0GvW4=",
+          "description": "Google Argon 2023",
+          "temporal_interval": {
+            "end_exclusive": "2024-01-01T00:00:00+00:00",
+            "start_inclusive": "2023-01-01T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEHblsqctplMVc5ramA7vSuNxUQxcomQwGAVAdnWTAWUYr3MgDHQW0LagJ95lB7QT75Ve6JgT2EVLOFGU7L3YrwA==",
+          "mmd": 86400,
+          "url": "https://ct.googleapis.com/logs/us1/argon2024/",
+          "log_id": "7s3QZNXbGs7FXLedtM0TojKHRny87N7DUUhZRnEftZs=",
+          "description": "Google Argon 2024",
+          "temporal_interval": {
+            "end_exclusive": "2025-01-01T00:00:00+00:00",
+            "start_inclusive": "2024-01-01T00:00:00+00:00"
+          }
+        },
+        {
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEV7jBbzCkfy7k8NDZYGITleN6405Tw7O4c4XBGA0jDliE0njvm7MeLBrewY+BGxlEWLcAd2AgGnLYgt6unrHGSw==",
+          "mmd": 86400,
+          "url": "https://yeti2024.ct.digicert.com/log/",
+          "log_id": "SLDja9qmRzQP5WoC+p0w6xxSActW3SyB2bu/qznYhHM=",
+          "description": "DigiCert Yeti 2024",
+          "temporal_interval": {
+            "end_exclusive": "2025-01-01T00:00:00+00:00",
+            "start_inclusive": "2024-01-01T00:00:00+00:00"
+          }
+        }
+      ],
+      "name": "Multiple operators"
+    }
+  ]
+}
