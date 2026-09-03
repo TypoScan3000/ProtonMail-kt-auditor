@@ -25,7 +25,7 @@ const (
 
 // State represents a kt monitor state for a given key transparency epoch.
 // It records data from the key transparency api, ct logs, and whether the monitor
-// has verified the included data. On receiving new data from either endpoint, the monitor fetches
+// has verified the included data. On receiving new data from either endpoint,
 // the state is fetched, compared against the data, and updated accordingly.
 type State struct {
 	EpochID                int                    `json:"EpochID"`
@@ -96,7 +96,7 @@ func (o *CheckEpochOptions) unixTime() int64 {
 }
 
 // CheckEpochStateAndUpdate checks if the epoch data returned from the Proton Api is
-// valid an conforms with the state.
+// valid and conforms with the state.
 // Additional checks that all ct certificates stored as unverified in the state conform with the state,
 // with AppendAndValidateObservedCert.
 // Returns ErrInvalidEpoch if the state is invalid.
@@ -161,7 +161,7 @@ func (state *State) validateUnverifiedCertificates() (err error) {
 // validates it. Returns:
 // - ErrNonMatchingCertificate if the certificate does not match with the epoch state.
 // - ErrIssuerTimeMismatch if the certificate's not-before time is not within 24h of the epoch issuer time.
-// - error if it fails to validate.s.
+// - error if it fails to validate.
 func (state *State) AppendAndValidateObservedCert(certificate *x509.Certificate) (err error) {
 	if !state.Verified {
 		return fmt.Errorf("state is not verified")

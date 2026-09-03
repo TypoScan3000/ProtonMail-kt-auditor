@@ -135,13 +135,13 @@ func main() {
 	var flags flags
 
 	flag.BoolVar(&flags.client, "client", false, "Execute as client")
-	flag.StringVar(&flags.origin, "origin", "", "Origin of the certificate if execute as client")
-	flag.StringVar(&flags.certPath, "certificate_path", "", "Path of the certificate file if execute as client")
+	flag.StringVar(&flags.origin, "origin", "", "Origin of the certificate if executed as client")
+	flag.StringVar(&flags.certPath, "certificate_path", "", "Path of the certificate file if executed as client")
 
 	flag.StringVar(&flags.ktDomain, "kt_base_domain", "keytransparency.ch", "The key transparency domain the server expects")
 	flag.IntVar(&flags.ktVersion, "kt_version", 1, "The key transparency version the server expects")
 	flag.StringVar(&flags.statePath, "state_path", defaultStatePath(), "The path where the server should store the monitoring state")
-	flag.IntVar(&flags.port, "port", 12101, "The prot to listen to for certificate events")
+	flag.IntVar(&flags.port, "port", 12101, "The port to listen to for certificate events")
 	flag.BoolVar(&flags.liveChecks, "live", false, "Enable the live time checks which compare to current time")
 	flag.BoolVar(&flags.crtSh, "crtsh", false, "Enable the crt.sh observer instead of the http listener for a ct monitor")
 	flag.BoolVar(&flags.disableVerifyTree, "disable_verify_tree", false, "Verify the key transparency trees")

@@ -30,7 +30,7 @@ const (
 	remove operation = 2
 )
 
-// Loader represents a client that allows to interact with
+// Loader represents a client that allows interacting with
 // Proton's key transparency api.
 type Loader struct {
 	hostURI       string

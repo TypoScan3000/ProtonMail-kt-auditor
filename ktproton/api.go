@@ -24,7 +24,7 @@ const (
 
 const apiVersion string = "v1"
 
-// ErrEpochDoesNotExist is returned if no epoch exist for the request.
+// ErrEpochDoesNotExist is returned if no epoch exists for the request.
 var ErrEpochDoesNotExist = errors.New("epoch does not exist")
 
 type epochResponseError struct {
@@ -49,7 +49,7 @@ type EpochResponse struct {
 }
 
 // MultiEpochResponse represents a response from the KT api
-// to get details for a multiple epochs.
+// to get details for multiple epochs.
 type MultiEpochResponse struct {
 	Code   int             `json:"Code"`
 	Epochs []EpochResponse `json:"Epochs"`
@@ -83,7 +83,7 @@ func NewClientWithContext(ctx context.Context, hostURL string, client common.HTT
 }
 
 // GetEpoch makes a HTTP GET call to the key transparency api to retrieve the
-// details for a epoch given its epochID.
+// details for an epoch given its epochID.
 func (c *Client) GetEpoch(epochID int) (epochResponse *EpochResponse, err error) {
 	context, cancel := context.WithTimeout(c.ctx, 10*time.Second)
 	defer cancel()
@@ -114,8 +114,8 @@ func (c *Client) GetEpoch(epochID int) (epochResponse *EpochResponse, err error)
 }
 
 // GetEpochWithRetry makes a HTTP GET call to the key transparency api to retrieve the
-// details for a epoch given its epochID.
-// Retires up to numberOfTrials if the epoch is not yet available, and sleeps for duration in each retry.
+// details for an epoch given its epochID.
+// Retries up to numberOfTrials if the epoch is not yet available, and sleeps for duration in each retry.
 // The sleep duration increases 2x on each retry.
 func (c *Client) GetEpochWithRetry(epochID int, numberOfTrials int, duration time.Duration) (epochResponse *EpochResponse, err error) {
 	ctx, cancel := context.WithCancel(c.ctx)
@@ -176,7 +176,7 @@ type EpochSincePage struct {
 	Err error
 }
 
-// GetEpochsSince makes multiple HTTP GET calls to retrieve the details of all epoch from start epoch until
+// GetEpochsSince makes multiple HTTP GET calls to retrieve the details of all epochs from start epoch until
 // the current epoch. Data can be retrieved in batches by reading from the returned channel.
 func (c *Client) GetEpochsSince(startEpoch int) (<-chan EpochSincePage, context.CancelFunc) {
 	queue := make(chan EpochSincePage, 1)
